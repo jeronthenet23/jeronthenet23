@@ -7,14 +7,14 @@ Homelab tinkerer and maker in Georgetown, CA. I run a self-hosted media, smart h
 **Media**
 - 🎬 **Emby**: media server, with NVENC hardware transcoding on an NVIDIA T400
 - 📺 **Sonarr / Radarr**: TV and movies on TRaSH Guides profiles, preferring 4K WEB-DL with Dolby Vision and Dolby Atmos
-- ⬇️ **SABnzbd** for Usenet, plus **qBittorrent** behind a VPN kill switch (Gluetun) as a fallback, with **Prowlarr** managing indexers
+- ⬇️ **SABnzbd** for Usenet, with **Prowlarr** managing indexers
 - 📡 **Threadfin**: curated live TV channels into Emby
 - 📚 **LazyLibrarian, Audiobookshelf, Kavita**: ebooks and audiobooks, with nightly loudness leveling for the audiobooks
 
 **Smart home and cameras**
-- 📷 **UniFi Protect**: 9 cameras, including the 3D printer
+- 📷 **UniFi Protect**: 10 cameras, including the 3D printer
 - 🏠 **Scrypted**: brings the Protect cameras into Apple Home, running on a separate GPU box
-- 🔌 **Homebridge**: everything else in HomeKit (Ring, Govee, Tuya, a coop controller)
+- 🔌 **Home Assistant**: lights, shades, showers, garage doors, Ring alarm, Govee and Tuya devices, bridged into Apple Home
 - 🖨️ **Bambu Lab H2S + AMS**: live camera with a data overlay in Protect, encoded on the GPU
 
 **Radio**
@@ -29,6 +29,7 @@ Homelab tinkerer and maker in Georgetown, CA. I run a self-hosted media, smart h
 - 📈 **Uptime Kuma** with push alerts, plus **Homepage** as the dashboard, with a server health panel (temperatures in °F, load, disks) that turns yellow or red at set limits
 - 🛡️ **ClamAV** scanning everything that gets downloaded
 - 🔔 **Notifiarr**: Discord notifications and TRaSH profile sync
+- 🗺️ **Docs as code**: network map and a one-page "everything" drawing generated from Python, rebuilt after every change
 
 ## Hardware
 
@@ -46,4 +47,5 @@ Homelab tinkerer and maker in Georgetown, CA. I run a self-hosted media, smart h
   - an NVIDIA NVENC encoding guide, the Linux ARP-flux fix, and idle heaters shown as "(off)" (#4)
   - MakerWorld model titles on the overlay's Job line (#5)
   - testing and debugging the GPU-composited HUD on an NVIDIA T400 (the fixes landed in #8 and #10)
+- **Five Alarm BBS**: a Synchronet bulletin board you can reach by telnet, SSH, the web, or a real dial-up modem over VoIP, on DOVE-Net and applying to FidoNet
 - [**sonarr-season-cleanup**](https://github.com/jeronthenet23/sonarr-season-cleanup): unmonitors and deletes older seasons in Sonarr, so only the latest season stays on disk
